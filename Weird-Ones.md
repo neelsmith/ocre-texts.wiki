@@ -1,1 +1,2 @@
-CAES DIVI VESP F DOMITIANIANVS COS VII,caesar divi vespasiani filivs domitianvs consvl Ⅶ
+DOMITIANIANVS
+IIII
