@@ -4,5 +4,6 @@ The question is simple; how well are messages conveyed in the legends of Roman I
 
 Our Early Approach
 * Online Coins of the Roman Empire (OCRE) has made available their data set of Roman Imperial coins. This set includes records of the denomination, issuing authority, region where struck, and the legend and type on both the obverse and reverse for coins issued from 31 BC to as late as 491 AD. 
-*    93733 
+* https://github.com/neelsmith/ocre-texts/wiki/Changes-and-omissions   
+93733 
 55928
