@@ -14,3 +14,5 @@
 
 * SECVRIT[ AVG S C
 * SECVRIT AVG[ S C
+
+* iven vs. ivven
