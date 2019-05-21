@@ -5,3 +5,7 @@ To work simultaneously with the numismatic corpus and its morphological analysis
 1. generate a word list of unique forms in the corpus
 2. parse the complete wordlist, and save the output (in SFST format)
 3. use `tabulae`'s `FstFileReader` to read the SFST output, and create a complete collection of `AnalyzedTokens`
+
+We can easily work with the corpus in relation to this collection, because the `AnalyzedToken` includes a `literalToken` member that gives the surface form.  If we parse the corpus into a series of tokens, say `analyses`, using the `NormalizedLegendOrthography` object, then for any token `tkn` of type `LexicalToken`, we can find its parses with 
+
+    analyses.filter(_.literalToken == tkn.string)
