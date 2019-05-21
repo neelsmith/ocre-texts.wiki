@@ -8,4 +8,4 @@ To work simultaneously with the numismatic corpus and its morphological analysis
 
 We can easily work with the corpus in relation to this collection, because the `AnalyzedToken` includes a `literalToken` member that gives the surface form.  If we parse the corpus into a series of tokens, say `analyses`, using the `NormalizedLegendOrthography` object, then for any token `tkn` of type `LexicalToken`, we can find its parses with 
 
-    analyses.filter(_.literalToken == tkn.string)
+    analyses.filter(_.token == tkn.string)
