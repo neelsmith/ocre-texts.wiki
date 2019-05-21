@@ -1,4 +1,4 @@
-The directory `ocre-morphology` has a `tabulae` dataset, that is, tabular files with stems and inflectional rules for building a morphological parser using `[tabulae](https://github.com/neelsmith/tabulae)`.
+The directory `ocre-morphology` has a `tabulae` dataset, that is, tabular files with stems and inflectional rules for building a morphological parser using [`tabulae`](https://github.com/neelsmith/tabulae).
 
 To work simultaneously with the numismatic corpus and its morphological analysis, we first create a collection of `AnalyzedTokens` as follows:
 
