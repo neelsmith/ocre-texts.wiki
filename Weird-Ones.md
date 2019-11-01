@@ -17,4 +17,5 @@
 
 * iven vs. ivven
 
-*RIC II, Part 1 (second edition) Titus 358
+* RIC II, Part 1 (second edition) Titus 358
+* I O M S P Q R V S PR S IMP CAE QVOD PER EV R P IN AMP AT Q TRAV S E
